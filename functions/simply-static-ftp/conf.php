@@ -1,0 +1,12 @@
+<?php
+$conf=[
+	'cat'=>'manage',
+	'meta'=>[
+		'ftp_host'=>['type'=>'options','option'=>'ftp_host','size'=>30],
+		'ftp_port'=>['type'=>'options','option'=>'ftp_port','size'=>10],
+		'ftp_user'=>['type'=>'options','option'=>'ftp_user','size'=>30],
+		'ftp_pass'=>['type'=>'options','option'=>'ftp_pass','size'=>30],
+		'ftp_rootpath'=>['type'=>'options','option'=>'ftp_rootpath','size'=>30],
+		'ftp_ssl'=>['type'=>'options','option'=>'ftp_ssl','input_type'=>'radio','value'=>['FTP'=>0,'FTPS'=>1]]
+	]
+];

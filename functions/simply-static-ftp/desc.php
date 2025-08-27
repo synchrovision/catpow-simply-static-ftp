@@ -1,0 +1,1 @@
+Simply StaticでHTML生成時に同時に指定のサーバーにFTPアップロードを行います。
